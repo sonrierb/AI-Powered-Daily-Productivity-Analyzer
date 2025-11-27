@@ -73,7 +73,7 @@ AI-Powered-Daily-Productivity-Analyzer/
 ## Installation & Setup
 
 ### 1. Clone the Repository
-git clone https://github.com/your-username/AI-Powered-Daily-Productivity-Analyzer.git
+git clone https://github.com/sonrierb/AI-Powered-Daily-Productivity-Analyzer.git
 cd AI-Powered-Daily-Productivity-Analyzer
 
 ### 2. Create & Activate Virtual Environment
